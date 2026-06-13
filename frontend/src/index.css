@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: #FFFFFF;
+    --color-primary: #8B5CF6;
+    --color-accent: #A855F7;
+    --color-text: #111827;
+    --color-secondary: #4B5563;
+    --color-card: #F9FAFB;
+    --color-card-hover: #F3F4F6;
+    --color-border: #E5E7EB;
+  }
+
+  .dark {
+    --color-bg: #0B0B0F;
+    --color-primary: #8B5CF6;
+    --color-accent: #A855F7;
+    --color-text: #FFFFFF;
+    --color-secondary: #A1A1AA;
+    --color-card: #16161E;
+    --color-card-hover: #1F1F2E;
+    --color-border: #2D2D3B;
+  }
+
+  body {
+    @apply bg-background text-text selection:bg-primary selection:text-white transition-colors duration-300;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-primary hover:bg-accent text-white rounded-lg transition-colors duration-200 font-medium focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-background disabled:opacity-50 disabled:cursor-not-allowed shadow-md hover:shadow-lg hover:-translate-y-0.5 transform;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-2 bg-card border border-border rounded-lg text-text focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors placeholder:text-secondary-text;
+  }
+  
+  .glass-panel {
+    @apply bg-card backdrop-blur-md border border-border rounded-xl shadow-xl transition-colors duration-300;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-background transition-colors duration-300;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-border rounded-full transition-colors duration-300;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-secondary-text;
+}
