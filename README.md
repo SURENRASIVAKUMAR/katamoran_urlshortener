@@ -73,10 +73,3 @@ graph TD
     Client -->|Redirects/:shortCode| API
 ```
 
-## Screenshots
-
-*(Add screenshots of the Dashboard, Analytics, and Landing pages here)*
-
-## AI Planning Document
-
-An implementation plan is included in the `.gemini/antigravity-ide/brain/...` artifacts folder tracking all decision-making and requirements matching.
